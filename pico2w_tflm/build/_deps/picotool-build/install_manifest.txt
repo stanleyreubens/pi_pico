@@ -1,0 +1,7 @@
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/_deps/picotool/picotool
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/_deps/picotool/picotoolTargets.cmake
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/_deps/picotool/picotoolTargets-release.cmake
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/_deps/picotool/picotoolConfig.cmake
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/_deps/picotool/picotoolConfigVersion.cmake
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/_deps/picotool/enc_bootloader.elf
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/_deps/picotool/enc_bootloader_mbedtls.elf

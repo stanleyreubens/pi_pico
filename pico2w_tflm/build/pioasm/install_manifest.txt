@@ -1,0 +1,5 @@
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pioasm-install/pioasm/pioasm
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pioasm-install/pioasm/pioasmTargets.cmake
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pioasm-install/pioasm/pioasmTargets-release.cmake
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pioasm-install/pioasm/pioasmConfig.cmake
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pioasm-install/pioasm/pioasmConfigVersion.cmake

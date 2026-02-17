@@ -1,0 +1,13 @@
+# Target labels
+ pioasmBuild
+# Source files and their labels
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2_common/pico_cyw43_driver/CMakeFiles/pioasmBuild
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2_common/pico_cyw43_driver/CMakeFiles/pioasmBuild.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2_common/pico_cyw43_driver/CMakeFiles/pioasmBuild-complete.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-build.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-configure.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-download.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-install.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-mkdir.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-patch.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/pioasmBuild-update.rule

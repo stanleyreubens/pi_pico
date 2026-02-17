@@ -1,0 +1,14 @@
+# Target labels
+ picotoolBuild
+# Source files and their labels
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2350/boot_stage2/CMakeFiles/picotoolBuild
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2350/boot_stage2/CMakeFiles/picotoolBuild.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2350/boot_stage2/CMakeFiles/picotoolBuild-complete.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pico-sdk/src/rp2350/boot_stage2/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule

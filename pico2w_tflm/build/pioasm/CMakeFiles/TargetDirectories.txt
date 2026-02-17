@@ -1,0 +1,7 @@
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pioasm/CMakeFiles/pioasm.dir
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pioasm/CMakeFiles/edit_cache.dir
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pioasm/CMakeFiles/rebuild_cache.dir
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pioasm/CMakeFiles/list_install_components.dir
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pioasm/CMakeFiles/install.dir
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pioasm/CMakeFiles/install/local.dir
+/Users/stanleyogbumuo/Downloads/research/pico2_benchmarking_items/pico2w_tflm/build/pioasm/CMakeFiles/install/strip.dir
